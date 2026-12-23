@@ -7,3 +7,4 @@ docs/_build/
 sidecar_edits.edit.html
 .venv/
 .pytest_cache/
+*.ovnote
